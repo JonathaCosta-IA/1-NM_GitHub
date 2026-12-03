@@ -112,9 +112,12 @@ if __name__=="__main__":
    
     import pandas as pd
     df = pd.read_csv('dados.csv')
-    x=df[df.columns[0]].values
+    
+    x = df[df.columns[0]].values
     y=df[df.columns[1]].values
-    m=8   # Grau
+    
+    m=7
+    # Grau
     
     xint=44.25    
     # Chamadas de métodos
@@ -122,7 +125,7 @@ if __name__=="__main__":
     y_pred = np.polyval(px, x)
     r2 = ea.r2(y, y_pred)             
     # Chamada de resultados e gráficos
-    results(r2,y_pred,xint,x,y,px,graph=0)
+    results(r2,y_pred,xint,x,y,px,graph=1)
     # Polinônio
     print(f'\n\nPolimônio de grau {m}: p(x)=',pol(px,digitos_coef=6))
 

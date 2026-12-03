@@ -80,7 +80,7 @@ if __name__== "__main__":
 
     f= lambda x: 8-4.5*(x - np.sin(x))    # ou def fun(x): ...
     a, b = -20, 30
-    calc_bissec(f,a,b,imax=500)  
+    calc_bissec(f,a,b,imax=500,graph=1)  
   
 
 
